@@ -1,5 +1,3 @@
-# DC713 DEF CON 26 Challenge Coin Errata
-
 Hey, shit happens. Here's what you need to know.
 
 ## Diana Cryptosystem Misalignment
