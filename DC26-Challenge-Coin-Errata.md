@@ -1,9 +1,5 @@
 Hey, shit happens. Here's what you need to know.
 
-## Diana Cryptosystem Misalignment
-
-To fix this error ROT24 the messages after you decode.
-
 ## Coin B Missing Engraving
 
 Add a "T" before "JELT".
