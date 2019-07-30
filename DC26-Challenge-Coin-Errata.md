@@ -3,7 +3,7 @@ Hey, shit happens. Here's what you need to know.
 ## Coin A Back side
 Replace the 2nd "P" in "EJPRP" with "R" so that it becomes "EJPRR".
 
-Replace "W" in "OOGJW" with "V" so that it becomes "OOGJV".
+Replace "W" in "OOGJW" with "X" so that it becomes "OOGJX".
 
 ## Coin B Missing Engraving
 
